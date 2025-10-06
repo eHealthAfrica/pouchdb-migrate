@@ -1,4 +1,3 @@
-var Promise = require('pouchdb/extras/promise')
 var checkpointer = require('./lib/checkpointer')
 var migrate = require('./lib/migrate')
 
